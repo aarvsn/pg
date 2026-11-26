@@ -1,6 +1,6 @@
 # PG
 
-PG  is a experimental Discord music bot whose every
+PG  is an experimental Discord music bot whose every
 instruction is hand-written **x86-64 assembly** (NASM, System V ABI,
 Linux/ELF). There is no C source file in this project: `gcc` appears only as
 a linker driver. All external functionality — TLS, SQLite, Opus, libsodium,
